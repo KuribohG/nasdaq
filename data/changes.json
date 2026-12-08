@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-07T08:31:00+00:00",
+  "updated_at": "2026-12-08T02:17:24+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "032048",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
+      "company": "华泰柏瑞基金",
+      "at": "2026-12-08T02:15:51+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        },
+        "sip_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        }
+      }
+    },
     {
       "code": "006479",
       "name": "广发纳斯达克100ETF联接人民币(QDII)C",
