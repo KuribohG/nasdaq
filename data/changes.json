@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-10T08:56:42+00:00",
+  "updated_at": "2026-12-11T05:58:57+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "032025",
+      "name": "南方纳斯达克100指数发起(QDII)T",
+      "company": "南方基金",
+      "at": "2026-12-11T05:57:24+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        },
+        "sip_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        }
+      }
+    },
     {
       "code": "032048",
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
