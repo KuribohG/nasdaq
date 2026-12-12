@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-11T05:58:57+00:00",
+  "updated_at": "2026-12-12T01:39:49+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "160213",
+      "name": "国泰纳斯达克100指数",
+      "company": "国泰基金",
+      "at": "2026-12-12T01:36:58+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "paused",
+          "after": "limited"
+        },
+        "purchase_limit": {
+          "before": {
+            "kind": "amount",
+            "value": 100.0,
+            "raw": "100.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          }
+        },
+        "sip_status": {
+          "before": "unsupported",
+          "after": "available"
+        },
+        "sip_min": {
+          "before": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "---"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          }
+        }
+      }
+    },
     {
       "code": "032025",
       "name": "南方纳斯达克100指数发起(QDII)T",
