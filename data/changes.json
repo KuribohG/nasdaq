@@ -1,7 +1,111 @@
 {
-  "updated_at": "2026-12-17T06:06:42+00:00",
+  "updated_at": "2026-12-17T15:11:57+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "017641",
+      "name": "摩根标普500指数(QDII)人民币A",
+      "company": "摩根基金(中国)",
+      "at": "2026-12-17T15:10:29+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "limited",
+          "after": "paused"
+        },
+        "purchase_limit": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 1.0,
+            "raw": "1.00元"
+          }
+        }
+      }
+    },
+    {
+      "code": "019172",
+      "name": "摩根纳斯达克100指数(QDII)人民币A",
+      "company": "摩根基金(中国)",
+      "at": "2026-12-17T15:10:29+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "limited",
+          "after": "paused"
+        },
+        "purchase_limit": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 1.0,
+            "raw": "1.00元"
+          }
+        }
+      }
+    },
+    {
+      "code": "019173",
+      "name": "摩根纳斯达克100指数(QDII)人民币C",
+      "company": "摩根基金(中国)",
+      "at": "2026-12-17T15:10:29+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "limited",
+          "after": "paused"
+        },
+        "sip_status": {
+          "before": "available",
+          "after": "unsupported"
+        },
+        "sip_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "---"
+          }
+        }
+      }
+    },
+    {
+      "code": "019305",
+      "name": "摩根标普500指数(QDII)人民币C",
+      "company": "摩根基金(中国)",
+      "at": "2026-12-17T15:10:29+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "limited",
+          "after": "paused"
+        },
+        "sip_status": {
+          "before": "available",
+          "after": "unsupported"
+        },
+        "sip_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "---"
+          }
+        }
+      }
+    },
     {
       "code": "031065",
       "name": "建信纳斯达克100指数(QDII)T人民币",
