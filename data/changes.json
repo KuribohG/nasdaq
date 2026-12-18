@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-17T20:39:30+00:00",
+  "updated_at": "2026-12-18T05:35:21+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "030171",
+      "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
+      "company": "博时基金",
+      "at": "2026-12-18T05:34:09+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        },
+        "sip_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        }
+      }
+    },
+    {
+      "code": "030815",
+      "name": "景顺长城纳斯达克科技ETF联接(QDII)T人民币",
+      "company": "景顺长城基金",
+      "at": "2026-12-18T05:34:09+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        },
+        "sip_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        }
+      }
+    },
+    {
+      "code": "031837",
+      "name": "博时标普500ETF联接T(人民币)",
+      "company": "博时基金",
+      "at": "2026-12-18T05:34:09+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        },
+        "sip_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        }
+      }
+    },
     {
       "code": "017641",
       "name": "摩根标普500指数(QDII)人民币A",
