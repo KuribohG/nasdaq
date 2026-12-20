@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-20T20:13:12+00:00",
+  "updated_at": "2026-12-20T23:41:23+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "030911",
+      "name": "华安纳斯达克100ETF联接(QDII)T",
+      "company": "华安基金",
+      "at": "2026-12-20T23:40:09+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        },
+        "sip_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        }
+      }
+    },
     {
       "code": "030171",
       "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
