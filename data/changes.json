@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-24T18:57:43+00:00",
+  "updated_at": "2026-12-25T00:24:23+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "032204",
+      "name": "华宝纳斯达克精选股票发起式(QDII)T",
+      "company": "华宝基金",
+      "at": "2026-12-25T00:20:37+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        },
+        "sip_status": {
+          "before": "unknown",
+          "after": "not_sold"
+        }
+      }
+    },
     {
       "code": "000834",
       "name": "大成纳斯达克100ETF联接(QDII)A",
