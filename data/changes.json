@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-29T03:03:57+00:00",
+  "updated_at": "2026-12-29T12:45:54+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "031611",
+      "name": "招商纳斯达克100ETF发起式联接(QDII)T",
+      "company": "招商基金",
+      "at": "2026-12-29T12:44:43+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "not_sold",
+          "after": "paused"
+        },
+        "purchase_limit": {
+          "before": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "未披露"
+          },
+          "after": {
+            "kind": "unlimited",
+            "value": null,
+            "raw": "无限额"
+          }
+        },
+        "purchase_min": {
+          "before": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "未披露"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          }
+        },
+        "sip_status": {
+          "before": "not_sold",
+          "after": "unsupported"
+        },
+        "sip_min": {
+          "before": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "未披露"
+          },
+          "after": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "---"
+          }
+        }
+      }
+    },
     {
       "code": "000834",
       "name": "大成纳斯达克100ETF联接(QDII)A",
