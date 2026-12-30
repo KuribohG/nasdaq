@@ -1,7 +1,151 @@
 {
-  "updated_at": "2026-12-30T06:50:07+00:00",
+  "updated_at": "2026-12-30T16:21:22+00:00",
   "baseline_at": "2026-10-08T05:10:46+00:00",
   "changes": [
+    {
+      "code": "016452",
+      "name": "南方纳斯达克100指数发起(QDII)A",
+      "company": "南方基金",
+      "at": "2026-12-30T16:15:36+00:00",
+      "changes": {
+        "purchase_limit": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 2.0,
+            "raw": "2.00元"
+          }
+        },
+        "purchase_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 2.0,
+            "raw": "2.00元"
+          }
+        },
+        "sip_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 2.0,
+            "raw": "2.00元"
+          }
+        }
+      }
+    },
+    {
+      "code": "016453",
+      "name": "南方纳斯达克100指数发起(QDII)C",
+      "company": "南方基金",
+      "at": "2026-12-30T16:15:36+00:00",
+      "changes": {
+        "purchase_limit": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 2.0,
+            "raw": "2.00元"
+          }
+        },
+        "purchase_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 2.0,
+            "raw": "2.00元"
+          }
+        },
+        "sip_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "amount",
+            "value": 2.0,
+            "raw": "2.00元"
+          }
+        }
+      }
+    },
+    {
+      "code": "019736",
+      "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
+      "company": "宝盈基金",
+      "at": "2026-12-30T16:15:36+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "limited",
+          "after": "paused"
+        },
+        "sip_status": {
+          "before": "available",
+          "after": "unsupported"
+        },
+        "sip_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "---"
+          }
+        }
+      }
+    },
+    {
+      "code": "019737",
+      "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+      "company": "宝盈基金",
+      "at": "2026-12-30T16:15:36+00:00",
+      "changes": {
+        "purchase_status": {
+          "before": "limited",
+          "after": "paused"
+        },
+        "sip_status": {
+          "before": "available",
+          "after": "unsupported"
+        },
+        "sip_min": {
+          "before": {
+            "kind": "amount",
+            "value": 10.0,
+            "raw": "10.00元"
+          },
+          "after": {
+            "kind": "unknown",
+            "value": null,
+            "raw": "---"
+          }
+        }
+      }
+    },
     {
       "code": "031611",
       "name": "招商纳斯达克100ETF发起式联接(QDII)T",
