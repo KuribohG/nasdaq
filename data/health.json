@@ -1,7 +1,7 @@
 {
-  "last_attempt_at": "2027-01-01T01:29:09+00:00",
-  "status": "ok",
+  "last_attempt_at": "2027-01-01T12:59:19+00:00",
+  "status": "partial",
   "collected": 128,
-  "matched": 128,
+  "matched": 130,
   "error": null
 }
